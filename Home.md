@@ -16,3 +16,6 @@
 - PHP 7.3. The idea is to follow PHP's schedule:
     - https://www.php.net/supported-versions.php
     - https://www.php.net/eol.php
+    - https://make.wordpress.org/core/handbook/references/php-compatibility-and-wordpress-versions/
+    - https://wordpress.org/about/requirements/
+    - https://wordpress.org/about/stats/
