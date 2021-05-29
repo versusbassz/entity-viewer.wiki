@@ -7,9 +7,6 @@
 - Query monitor & extensions
 - Debug bar & extensions
 
-## Ideas
-- compatibility with "Query monitor" (a tab with data)
-
 ## Dependencies
 - https://github.com/js-cookie/js-cookie
 - https://github.com/joequery/Stupid-Table-Plugin
