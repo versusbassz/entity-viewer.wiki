@@ -19,3 +19,4 @@
     - https://make.wordpress.org/core/handbook/references/php-compatibility-and-wordpress-versions/
     - https://wordpress.org/about/requirements/
     - https://wordpress.org/about/stats/
+- A current or a previous version of WordPress core
