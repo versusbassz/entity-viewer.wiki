@@ -3,5 +3,11 @@
 
 ## Related plugins
 - https://wordpress.org/plugins/show-hidden-post-meta/
-- Query monitor
-- Debug bar - *
+- Query monitor & extensions
+- Debug bar & extensions
+
+## Ideas
+- compatibility with "Query monitor" (a tab with data)
+
+## Dependencies
+- https://github.com/lucatume/wp-browser
