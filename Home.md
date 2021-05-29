@@ -11,3 +11,8 @@
 
 ## Dependencies
 - https://github.com/lucatume/wp-browser
+
+## Requirements
+- PHP 7.3. The idea is to follow PHP's schedule:
+    - https://www.php.net/supported-versions.php
+    - https://www.php.net/eol.php
