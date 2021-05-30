@@ -27,7 +27,7 @@
 - [x] search by fields: meta_id, key, value
 - [x] a query and a row content are matched in lower case
 - [x] rows without a query are hidden
-- [ ] highlight found queries in rows #23
+- [ ] highlight found queries in rows [#23](https://github.com/versusbassz/wp-meta-viewer/issues/23)
 - [x] don't send a form on pressed "Enter" key
 - [x] don't break sorting, "pretty values"
 
