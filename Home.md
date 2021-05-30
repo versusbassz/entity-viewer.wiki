@@ -1,7 +1,7 @@
 ## Similar plugins
 - https://wordpress.org/plugins/custom-field-finder/
 - https://wordpress.org/plugins/post-meta-inspector/
-- https://wordpress.org/plugins/jsm-show-post-meta/ & siblings (see plugin's description)
+- https://wordpress.org/plugins/jsm-show-post-meta/ & siblings (see the plugin's description)
 
 ## Related plugins
 - https://wordpress.org/plugins/show-hidden-post-meta/
