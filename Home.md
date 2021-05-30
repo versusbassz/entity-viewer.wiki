@@ -1,4 +1,4 @@
-## Other plugins
+## Similar plugins
 - https://wordpress.org/plugins/custom-field-finder/
 - https://wordpress.org/plugins/post-meta-inspector/
 
