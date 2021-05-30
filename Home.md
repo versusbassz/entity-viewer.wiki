@@ -20,3 +20,13 @@
     - https://wordpress.org/about/requirements/
     - https://wordpress.org/about/stats/
 - Current or previous versions of WordPress core
+
+## Search specification
+- [x] search by fields: id, key, value
+- [x] a query and a row content are matched in lower case
+- [x] rows without pattern are hidden
+- [ ] highlight found patterns in rows
+- [ ] don't send form on Enter
+- [x] don't break sorting, "pretty values"
+- probably in the future:
+    - fuzzy search
