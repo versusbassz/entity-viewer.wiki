@@ -22,11 +22,12 @@
 - Current or previous versions of WordPress core
 
 ## Search specification
-- [x] search by fields: id, key, value
+- [x] search by fields: meta_id, key, value
 - [x] a query and a row content are matched in lower case
-- [x] rows without pattern are hidden
-- [ ] highlight found patterns in rows
-- [ ] don't send form on Enter
+- [x] rows without a query are hidden
+- [ ] highlight found queries in rows
+- [ ] don't send a form on pressed "Enter" key
 - [x] don't break sorting, "pretty values"
-- probably in the future:
-    - fuzzy search
+
+Probably in the future:
+- fuzzy search
