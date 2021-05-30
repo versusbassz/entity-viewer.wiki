@@ -5,7 +5,7 @@
 ## Related plugins
 - https://wordpress.org/plugins/show-hidden-post-meta/
 - Query monitor & extensions
-    - [dotorg](https://wordpress.org/plugins/query-monitor/), [github](https://github.com/johnbillion/query-monitor/), [official site](https://querymonitor.com/)
+    - [wp.org](https://wordpress.org/plugins/query-monitor/), [github](https://github.com/johnbillion/query-monitor/), [official site](https://querymonitor.com/)
 - Debug bar & extensions
 
 ## Dependencies
