@@ -26,7 +26,7 @@
 - [x] a query and a row content are matched in lower case
 - [x] rows without a query are hidden
 - [ ] highlight found queries in rows
-- [ ] don't send a form on pressed "Enter" key
+- [x] don't send a form on pressed "Enter" key
 - [x] don't break sorting, "pretty values"
 
 Probably in the future:
