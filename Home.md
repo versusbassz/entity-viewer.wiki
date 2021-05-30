@@ -19,7 +19,7 @@
     - https://make.wordpress.org/core/handbook/references/php-compatibility-and-wordpress-versions/
     - https://wordpress.org/about/requirements/
     - https://wordpress.org/about/stats/
-- Current or previous versions of WordPress core
+- Current version of WordPress core and the previous one. For example, if for now the current WP version is `5.7`, so the supported versions are `5.6` and `5.7`
 
 ## Search specification
 - [x] search by fields: meta_id, key, value
