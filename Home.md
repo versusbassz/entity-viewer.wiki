@@ -12,6 +12,7 @@
 ## Dependencies
 - https://github.com/js-cookie/js-cookie
 - https://github.com/lucatume/wp-browser
+- React / Babel / Webpack
 
 Used earlier:
 - https://github.com/joequery/Stupid-Table-Plugin (jquery plugin, abaddoned, removed in v0.2.0)
