@@ -11,8 +11,10 @@
 
 ## Dependencies
 - https://github.com/js-cookie/js-cookie
-- https://github.com/joequery/Stupid-Table-Plugin
 - https://github.com/lucatume/wp-browser
+
+Used earlier:
+- https://github.com/joequery/Stupid-Table-Plugin (jquery plugin, abaddoned, removed in v0.2.0)
 
 ## Requirements
 - PHP 7.3. The idea is to follow PHP's schedule:
