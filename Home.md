@@ -1,6 +1,8 @@
 ## Similar plugins
+- https://wordpress.org/plugins/display-metadata/
 - https://wordpress.org/plugins/custom-field-finder/
 - https://wordpress.org/plugins/post-meta-inspector/
+- https://wordpress.org/plugins/post-meta-viewer/
 - https://wordpress.org/plugins/jsm-show-post-meta/ & siblings (see the plugin's description)
 
 ## Related plugins
