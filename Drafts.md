@@ -5,3 +5,32 @@
 ```js
 console.log(`[META-VIEWER] process.env.NODE_ENV = ${process.env.NODE_ENV}`);
 ```
+
+```
+[
+    {
+      id: 1,
+      key: 'key1',
+      value: 'value1',
+      value_pretty: null,
+    },
+    {
+      id: 2,
+      key: 'key2',
+      value: 'value2',
+      value_pretty: null,
+    },
+    {
+      id: 3,
+      key: 'zkey3',
+      value: 'value3',
+      value_pretty: 'value3-pretty',
+    },
+    {
+      id: 4,
+      key: 'key4',
+      value: 'value4',
+      value_pretty: 'value4-pretty',
+    },
+  ]
+```
