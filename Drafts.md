@@ -6,6 +6,8 @@
 console.log(`[META-VIEWER] process.env.NODE_ENV = ${process.env.NODE_ENV}`);
 ```
 
+`/wp-admin/admin-ajax.php?action=vsm_refresh_data`
+
 ```
 [
     {
