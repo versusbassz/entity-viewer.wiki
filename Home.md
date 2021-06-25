@@ -1,7 +1,7 @@
 ## Similar plugins
 - https://wordpress.org/plugins/display-metadata/
 - https://wordpress.org/plugins/custom-field-finder/
-- https://wordpress.org/plugins/post-meta-inspector/
+- https://wordpress.org/plugins/post-meta-inspector/ ([github](https://github.com/Automattic/Post-Meta-Inspector))
 - https://wordpress.org/plugins/post-meta-viewer/
 - https://wordpress.org/plugins/jsm-show-post-meta/ & siblings (see the plugin's description)
 
@@ -10,6 +10,7 @@
 - Query monitor & extensions
     - [wp.org](https://wordpress.org/plugins/query-monitor/), [github](https://github.com/johnbillion/query-monitor/), [official site](https://querymonitor.com/)
 - Debug bar & extensions
+- https://wordpress.org/plugins/custom-metadata/ ([github](https://github.com/Automattic/custom-metadata))
 
 ## Dependencies
 - https://github.com/js-cookie/js-cookie
