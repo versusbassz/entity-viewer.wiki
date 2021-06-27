@@ -47,6 +47,6 @@ else {
 }
 ```
 
-````
+```
 dump([$user_id, $capability, $allowed, $allowed_filtered]);
 ```
