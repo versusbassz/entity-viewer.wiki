@@ -2,6 +2,7 @@
 - https://wordpress.org/plugins/display-metadata/
 - https://wordpress.org/plugins/custom-field-finder/
 - https://wordpress.org/plugins/post-meta-inspector/ ([github](https://github.com/Automattic/Post-Meta-Inspector))
+    - 42 stars, 3k+ installs active, 51k installs overall 
 - https://wordpress.org/plugins/post-meta-viewer/
 - https://wordpress.org/plugins/jsm-show-post-meta/ & siblings (see the plugin's description)
 
