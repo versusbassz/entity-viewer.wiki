@@ -42,10 +42,10 @@ Probably in the future:
 
 ## How to release
 A version looks like `1.2.3` (semver).
+- `git checkout {release-branch/commit}
 - `git tag -a {version} -m "{version}"`
 - `git push origin {version}`
 - make release on Github
     - `make release`
-    - create zip-file
-    - attach to the release on Github
-    - add a link to a milestone's issues to the release on Github
+    - attach a result zip-file to a release on Github
+    - add a link to a milestone's issues to a release on Github
