@@ -29,6 +29,10 @@ Used earlier:
     - https://wordpress.org/about/stats/
 - Current version of WordPress core and the previous one. For example, if for now the current WP version is `5.7`, so the supported versions are `5.6` and `5.7`
 
+## Naming
+- filters: `vsm/example_of_filter_name/second_level
+- CSS classes: `vsm-name-of-class`
+
 ## Search specification
 - [x] search by fields: meta_id, key, value
 - [x] a query and a row content are matched in lower case
