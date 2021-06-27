@@ -39,3 +39,13 @@ Used earlier:
 
 Probably in the future:
 - fuzzy search
+
+## How to release
+A version looks like `1.2.3` (semver).
+- `git tag -a {version} -m "{version}"
+- `git push origin {version}`
+- make release on Github
+    - `make release`
+    - create zip-file
+    - attach to the release on Github
+    - add a link to a milestone's issues to the release on Github
