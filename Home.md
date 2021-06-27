@@ -3,10 +3,14 @@
     - 0 stars, 30+ installs active, 204 installs overall
     - the cool UI idea for displaying of structured (serialized) data
 - https://wordpress.org/plugins/custom-field-finder/
+    - no github, 1k+ installs active, 7k installs overall
 - https://wordpress.org/plugins/post-meta-inspector/ ([github](https://github.com/Automattic/Post-Meta-Inspector))
-    - 42 stars, 3k+ installs active, 51k installs overall 
+    - 42 stars, 3k+ installs active, 51k installs overall
 - https://wordpress.org/plugins/post-meta-viewer/
-- https://wordpress.org/plugins/jsm-show-post-meta/ & siblings (see the plugin's description)
+    - no github, 40 installs active, 382 installs overall
+- JSM plugins
+    - https://wordpress.org/plugins/jsm-show-post-meta/ ([github](https://github.com/jsmoriss/jsm-show-post-meta))
+        - 1 star, 3k+ installs active, 23k installs overall
 
 ## Related plugins
 - https://wordpress.org/plugins/show-hidden-post-meta/
