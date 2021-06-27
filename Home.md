@@ -43,7 +43,7 @@ Probably in the future:
 ## How to release
 A version looks like `1.2.3` (semver).
 - change version in the entry PHP-file and commit
-- `git checkout {release-branch/commit}
+- `git checkout {release-branch/commit}`
 - `git tag -a {version} -m "{version}"`
 - `git push origin {version}`
 - make release on Github
