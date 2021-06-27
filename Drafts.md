@@ -46,3 +46,7 @@ else {
     console.log("Not requested", isSavingPost, didPostSaveRequestSucceed);
 }
 ```
+
+````
+dump([$user_id, $capability, $allowed, $allowed_filtered]);
+```
