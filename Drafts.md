@@ -36,3 +36,13 @@ console.log(`[META-VIEWER] process.env.NODE_ENV = ${process.env.NODE_ENV}`);
     },
   ]
 ```
+
+```
+// Gutenberg integration, debug code
+
+console.log("Refreshing was requested");
+
+else {
+    console.log("Not requested", isSavingPost, didPostSaveRequestSucceed);
+}
+```
