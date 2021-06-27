@@ -30,7 +30,7 @@ Used earlier:
 - Current version of WordPress core and the previous one. For example, if for now the current WP version is `5.7`, so the supported versions are `5.6` and `5.7`
 
 ## Naming
-- filters: `vsm/example_of_filter_name/second_level
+- WP PHP filters: `vsm/example_of_filter_name/second_level --- ACF style
 - CSS classes: `vsm-name-of-class`
 
 ## Search specification
