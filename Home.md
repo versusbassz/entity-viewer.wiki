@@ -12,11 +12,11 @@
     - https://wordpress.org/plugins/jsm-show-post-meta/ ([github](https://github.com/jsmoriss/jsm-show-post-meta))
         - 1 star, 3k+ installs active, 23k installs overall
     - https://wordpress.org/plugins/jsm-show-user-meta/ ([github](https://github.com/jsmoriss/jsm-show-user-meta))
-        - 2 star, 1k+ installs active, 12k installs overall
+        - 2 stars, 1k+ installs active, 12k installs overall
     - https://wordpress.org/plugins/jsm-show-term-meta/ ([github](https://github.com/jsmoriss/jsm-show-term-meta))
-        - 1 star, 200+ installs active, 5k installs overall
+        - 2 stars, 200+ installs active, 5k installs overall
     - https://wordpress.org/plugins/jsm-show-comment-meta/ ([github](https://github.com/jsmoriss/jsm-show-comment-meta))
-        - 1 star, <10 installs active, 295 installs overall
+        - 0 stars, <10 installs active, 295 installs overall
 
 ## Related plugins
 - https://wordpress.org/plugins/show-hidden-post-meta/
@@ -43,7 +43,7 @@ Used earlier:
 - Current version of WordPress core and the previous one. For example, if for now the current WP version is `5.7`, so the supported versions are `5.6` and `5.7`
 
 ## Naming
-- WP PHP filters: `vsm/example_of_filter_name/second_level --- ACF style
+- WP PHP filters: `vsm/example_of_filter_name/second_level` --- ACF style
 - CSS classes: `vsm-name-of-class`
 
 ## Search specification
