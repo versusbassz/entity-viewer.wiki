@@ -42,7 +42,7 @@ Probably in the future:
 
 ## How to release
 A version looks like `1.2.3` (semver).
-- `git tag -a {version} -m "{version}"
+- `git tag -a {version} -m "{version}"`
 - `git push origin {version}`
 - make release on Github
     - `make release`
