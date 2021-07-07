@@ -61,7 +61,7 @@ Probably in the future:
 A version looks like `1.2.3` (semver).
 
 - change version in the entry PHP-file, `readme.txt`
-- add info about a new version to `CHANGELOG.md` and `readme.txt`
+- add change-notes of a new version to `CHANGELOG.md` and `readme.txt`
 - commit
 - `git checkout {release-branch/commit}`
 - `git tag -a {version} -m "{version}"`
