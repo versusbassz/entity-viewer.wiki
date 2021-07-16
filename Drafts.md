@@ -1,5 +1,6 @@
 ## TODO
 - import notes from Dropbox
+- look at https://datatables.net/ (seems like it's not necessary)
 
 ## Misc
 ```js
