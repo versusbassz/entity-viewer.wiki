@@ -1,5 +1,5 @@
 ## Similar plugins
-- https://wordpress.org/plugins/display-metadata/ ([github](https://github.com/trasweb/DisplayMetadata/))
+- https://wordpress.org/plugins/display-metadata/ (github: [old](https://github.com/trasweb/DisplayMetadata/), [new](https://github.com/manuelcanga/DisplayMetadata/))
     - 0 stars, 30+ installs active, 204 installs overall
     - the cool UI idea for displaying of structured (serialized) data
 - https://wordpress.org/plugins/custom-field-finder/
