@@ -1,6 +1,7 @@
 ## TODO
 - import notes from Dropbox
 - look at https://datatables.net/ (seems like it's not necessary)
+- maybe use https://www.npmjs.com/package/classnames ?
 
 ## Misc
 ```js
