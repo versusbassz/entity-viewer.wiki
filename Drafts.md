@@ -14,6 +14,8 @@
 console.log(`[META-VIEWER] process.env.NODE_ENV = ${process.env.NODE_ENV}`);
 ```
 
+`return <h1>Temporary block</h1>;`
+
 `/wp-admin/admin-ajax.php?action=vsm_refresh_data&entity=post&id=12`
 
 ```
