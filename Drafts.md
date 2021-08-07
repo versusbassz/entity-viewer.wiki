@@ -5,9 +5,7 @@
 - React components structure: https://miro.com/app/board/o9J_l4rnJco=/
 
 ## Recent commit message
-- move old components to separate files
-- move JS-helpers to separate files (by sense) 
-- provide global JS-variable (`vsm`) as a prop for the root component
+- ...
 
 ## Misc
 ```js
