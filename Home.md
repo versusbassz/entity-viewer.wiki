@@ -29,6 +29,7 @@
 - https://github.com/js-cookie/js-cookie
 - https://github.com/lucatume/wp-browser
 - React / Babel / Webpack
+    - https://www.npmjs.com/package/classnames
 
 Used earlier:
 - https://github.com/joequery/Stupid-Table-Plugin (jquery plugin, abaddoned, removed in v0.2.0)
