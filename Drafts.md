@@ -1,7 +1,6 @@
 ## TODO
 - import notes from Dropbox
 - look at https://datatables.net/ (seems like it's not necessary)
-- maybe use https://www.npmjs.com/package/classnames ?
 - React components structure: https://miro.com/app/board/o9J_l4rnJco=/
 
 ## Recent commit message
