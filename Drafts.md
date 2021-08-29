@@ -2,6 +2,11 @@
 - import notes from Dropbox
 - look at https://datatables.net/ (seems like it's not necessary)
 - React components structure: https://miro.com/app/board/o9J_l4rnJco=/
+- check Pixie's plugin
+    - https://wordpress.org/plugins/wp-table-pixie
+    - https://www.ianmjones.com/posts/2016-12-10-new-wordpress-plugin-meta-pixie/
+    - https://github.com/bytepixie/meta-pixie
+    - https://www.bytepixie.com/
 
 ## Recent commit message
 - ...
