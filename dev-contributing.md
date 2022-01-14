@@ -1,8 +1,16 @@
 ## Development environment (dev-env)
-To run tests and development site the project uses "Woodby" (
-[repo](https://github.com/wodby/docker4wordpress),
-[docs](https://wodby.com/docs/1.0/stacks/wordpress/local/)
-) with some adjustments.
+To run tests and development site the project uses "Woodby"
+([repo](https://github.com/wodby/docker4wordpress),
+[docs](https://wodby.com/docs/1.0/stacks/wordpress/local/))
+ with some adjustments.
+
+```shell
+# Run from scratch (up)
+# To start
+# To stop
+# To delete (down)
+# run tests
+```
 
 ## How to release
 A version looks like `1.2.3` (semver).
