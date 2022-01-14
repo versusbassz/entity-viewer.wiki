@@ -2,7 +2,7 @@
 [Home](https://github.com/versusbassz/entity-viewer/wiki/Home)
 
 [dev--contributing](https://github.com/versusbassz/entity-viewer/wiki/dev-contributing)  
-[dev--naming](https://github.com/versusbassz/wp-batcher/wiki/dev-naming)  
+[dev--naming](https://github.com/versusbassz/entity-viewer/wiki/dev-naming)  
 
 [dev--notes](https://github.com/versusbassz/entity-viewer/wiki/dev-notes)  
 [dev--drafts](https://github.com/versusbassz/entity-viewer/wiki/dev-drafts)  
