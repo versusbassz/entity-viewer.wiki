@@ -41,11 +41,9 @@ Used earlier:
     - https://make.wordpress.org/core/handbook/references/php-compatibility-and-wordpress-versions/
     - https://wordpress.org/about/requirements/
     - https://wordpress.org/about/stats/
-- Current version of WordPress core and the previous one. For example, if for now the current WP version is `5.7`, so the supported versions are `5.6` and `5.7`
 
-## Naming
-- WP PHP filters: `vsm/example_of_filter_name/second_level` --- ACF style
-- CSS classes: `vsm-name-of-class`
+    Issue #10 should be mentioned in such commits
+- Current version of WordPress core and the previous one. For example, if for now the current WP version is `5.7`, so the supported versions are `5.6` and `5.7`
 
 ## Search specification
 - [x] search by fields: meta_id, key, value
@@ -57,20 +55,3 @@ Used earlier:
 
 Probably in the future:
 - fuzzy search
-
-## How to release
-A version looks like `1.2.3` (semver).
-
-- change version in the entry PHP-file, `readme.txt`
-- add change-notes of a new version to `CHANGELOG.md` and `readme.txt`
-- commit
-- `git checkout {release-branch/commit}`
-- `git tag -a {version} -m "{version}"`
-- `git push origin {version}`
-- make release on Github
-    - `make release`
-    - rename a result zip-file to the template `wp-meta-viewer.{version}.zip`
-    - attach a result zip-file to a release on Github
-    - add a link to a milestone's issues to a release on Github
-
-Changelog tags: `New`, `Enhancement`, `Tweak`, `Fix`, `Dev`, `i18n`, `Maintenance`, `Security`
