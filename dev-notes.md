@@ -1,3 +1,6 @@
+This page contains just random notes of the maintainer.  
+There is a big chance that this info is useless for you and you don't need to read that.
+
 ## Similar plugins
 - https://wordpress.org/plugins/display-metadata/ (github: [old](https://github.com/trasweb/DisplayMetadata/), [new](https://github.com/manuelcanga/DisplayMetadata/))
     - 0 stars, 30+ installs active, 204 installs overall

@@ -1,3 +1,6 @@
+## Development environment (dev-env)
+To run tests and development site the project uses `Woodby` with some adjustments.
+
 ## How to release
 A version looks like `1.2.3` (semver).
 
