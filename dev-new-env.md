@@ -14,3 +14,4 @@
 - [ ] ability to run e2e tests inside docker (headless)
 - [ ] ability to use the setup for the matrix: php 7.4-8.1, wp 5.7-5.9
 - [ ] don't corrupt `uploads` during any type of tests
+- [ ] ability to run on CI pipelines like Github Actions
