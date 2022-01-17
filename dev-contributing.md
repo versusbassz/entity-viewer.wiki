@@ -17,4 +17,4 @@ Changelog tags: `New`, `Enhancement`, `Tweak`, `Fix`, `Dev`, `i18n`, `Maintenanc
 `Security`, `Critical`, `Requirements`
 
 ## Development environment (dev-env)
-See [dev-env](https://github.com/versusbassz/entity-viewer/wiki/dev-new-env)
+See [dev-env](https://github.com/versusbassz/entity-viewer/wiki/dev-dev-env)
