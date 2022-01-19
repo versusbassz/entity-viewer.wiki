@@ -7,13 +7,13 @@ with some adjustments.
 See `Makefile` in the project root for shell commands.
 
 ### /etc/hosts
-`127.0.0.1 ev.docker.localhost pma.ev.docker.localhost webgrind.ev.docker.localhost test.ev.docker.localhost`
+`127.0.0.1 ev.docker.local pma.ev.docker.local webgrind.ev.docker.local test.ev.docker.local`
 
 ### Links
-- http://ev.docker.localhost:8000/ --- WordPress
-- http://pma.ev.docker.localhost:8000/ --- PHPMyAdmin
-- http://webgrind.ev.docker.localhost:8000/ --- WebGrind (XDebug profiles viewer)
-- http://test.ev.docker.localhost:8000/ --- WP installation for tests (e2e)
+- http://ev.docker.local:8000/ --- WordPress
+- http://pma.ev.docker.local:8000/ --- PHPMyAdmin
+- http://webgrind.ev.docker.local:8000/ --- WebGrind (XDebug profiles viewer)
+- http://test.ev.docker.local:8000/ --- WP installation for tests (e2e)
 
 ### Credentials
 - wp-admin: login: `admin`, password: `admin`
@@ -29,6 +29,13 @@ PHP_IDE_CONFIG: serverName=default
 Mappings (in IDE) for mode=debug
 - `{project root}` -> `/var/www/html/wp-content/plugins/entity-viewer/`
 - `{project root}/custom/wp-core/` -> `/var/www/html/`
+- `{project root}/tools/mu-plugins/` -> `/var/www/html/wp-content/mu-plugins/`
+
+### VNC
+```shell
+sudo apt-get install tigervnc-common # for vncpasswd
+sudo apt-get install tigervnc-viewer # for vncviewer
+```
 
 ### Troubleshooting
 Error `could not find an available, non-overlapping IPv4 address pool among the defaults to assign to the network`
