@@ -1,13 +1,13 @@
 ## Requirements
 
 ### MVP
-- [ ] different tables (`$wp_prefix`) or different db for all types of tests
+- [x] different tables (`$wp_prefix`) or different db for all types of tests
     - DB is better because wp-browser use sql dumps
-- [ ] a separate domain for e2e tests
-- [ ] an ability to run e2e tests from host OS (non-headless)
+- [x] a separate domain for e2e tests
+- [x] an ability to run e2e tests from host OS (non-headless)
 - [ ] run all types of tests on the same codebase (including wp-core files)
-- [ ] test type: e2e (acceptance)
-- [ ] make commands to rule them all
+- [x] test type: e2e (acceptance)
+- [x] make commands to rule them all
 - [ ] test type: wp-core integration tests
 
 ### Good to have

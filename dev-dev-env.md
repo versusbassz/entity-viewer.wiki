@@ -7,12 +7,13 @@ with some adjustments.
 See `Makefile` in the project root for shell commands.
 
 ### /etc/hosts
-`127.0.0.1 ev.docker.localhost pma.ev.docker.localhost webgrind.ev.docker.localhost`
+`127.0.0.1 ev.docker.localhost pma.ev.docker.localhost webgrind.ev.docker.localhost test.ev.docker.localhost`
 
 ### Links
 - http://ev.docker.localhost:8000/ --- WordPress
-- http://pma.docker.localhost:8000/ --- PHPMyAdmin
+- http://pma.ev.docker.localhost:8000/ --- PHPMyAdmin
 - http://webgrind.ev.docker.localhost:8000/ --- WebGrind (XDebug profiles viewer)
+- http://test.ev.docker.localhost:8000/ --- WordPress
 
 ### Credentials
 - wp-admin: login: `admin`, password: `admin`
