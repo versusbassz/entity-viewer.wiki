@@ -13,7 +13,7 @@ See `Makefile` in the project root for shell commands.
 - http://ev.docker.localhost:8000/ --- WordPress
 - http://pma.ev.docker.localhost:8000/ --- PHPMyAdmin
 - http://webgrind.ev.docker.localhost:8000/ --- WebGrind (XDebug profiles viewer)
-- http://test.ev.docker.localhost:8000/ --- WordPress
+- http://test.ev.docker.localhost:8000/ --- WP installation for tests (e2e)
 
 ### Credentials
 - wp-admin: login: `admin`, password: `admin`
