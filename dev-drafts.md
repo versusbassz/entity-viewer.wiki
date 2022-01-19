@@ -11,9 +11,6 @@ There is a big chance that this info is useless for you and you don't need to re
     - https://github.com/bytepixie/meta-pixie
     - https://www.bytepixie.com/
 
-## Recent commit message
-- ...
-
 ## Misc
 ```js
 console.log(`[META-VIEWER] process.env.NODE_ENV = ${process.env.NODE_ENV}`);
