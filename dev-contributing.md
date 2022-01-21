@@ -13,8 +13,8 @@ A version looks like `1.2.3` (semver).
     - attach a result zip-file to a release on Github
     - add a link to a milestone's issues to a release on Github
 
-Changelog tags: `New`, `Enhancement`, `Tweak`, `Fix`, `Dev`, `i18n`, `Maintenance`, 
-`Security`, `Critical`, `Requirements`
+Changelog tags: `New`, `Enhancement`, `Fix`, `Dev`, `i18n`, `Maintenance`, 
+`Security`, `Critical`, `Requirements`, `Misc`
 
 ## Development environment (dev-env)
 See [dev-env](https://github.com/versusbassz/entity-viewer/wiki/dev-dev-env)
