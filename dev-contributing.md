@@ -9,7 +9,7 @@ A version looks like `1.2.3` (semver).
 - `git push origin {version}`
 - make release on Github
     - `make release`
-    - rename a result zip-file to the template `wp-meta-viewer.{version}.zip`
+    - rename a result zip-file to the template `entity-viewer.{version}.zip`
     - attach a result zip-file to a release on Github
     - add a link to a milestone's issues to a release on Github
 
