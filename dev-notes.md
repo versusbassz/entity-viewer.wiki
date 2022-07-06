@@ -27,6 +27,7 @@ There is a big chance that this info is useless for you and you don't need to re
     - [wp.org](https://wordpress.org/plugins/query-monitor/), [github](https://github.com/johnbillion/query-monitor/), [official site](https://querymonitor.com/)
 - Debug bar & extensions
 - https://wordpress.org/plugins/custom-metadata/ ([github](https://github.com/Automattic/custom-metadata))
+- https://github.com/qriouslad/variable-inspector
 
 ## Dependencies
 - https://github.com/js-cookie/js-cookie
