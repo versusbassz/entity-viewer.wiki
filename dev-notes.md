@@ -6,7 +6,7 @@ There is a big chance that this info is useless for you and you don't need to re
     - 0 stars, 30+ installs active, 204 installs overall
     - the cool UI idea for displaying of structured (serialized) data
 - https://wordpress.org/plugins/post-meta-data-manager/ ([github](https://github.com/gandhihitesh9/post-meta-data-manager))
-    - 2 stark, 1k+ installs (active), semi-active
+    - 2 stars, 1k+ installs (active), semi-active
 - https://wordpress.org/plugins/custom-field-finder/
     - no github, 1k+ installs active, 7k installs overall
 - https://wordpress.org/plugins/post-meta-inspector/ ([github](https://github.com/Automattic/Post-Meta-Inspector))
